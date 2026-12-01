@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RSfashion | Tailoring &amp; Fashion eCommerce HTML Template: demos and features</title>
+    <meta name="description"
+        content="RSfashion is a 20-page tailoring and fashion eCommerce HTML template with 5 homepage layouts, live shop filters, cart, checkout and a refined motion system.">
+    <meta name="theme-color" content="#0D1F1A">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/landing.css">
+    <script>document.documentElement.className += ' js boot'; setTimeout(function () { document.documentElement.classList.remove('boot') }, 2400);</script>
+</head>
+
+<body class="ld">
+    <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden"
+        aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="i-search" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-4-4" />
+            </symbol>
+            <symbol id="i-user" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+            </symbol>
+            <symbol id="i-bag" viewBox="0 0 24 24">
+                <path d="M5 8h14l-1 12H6L5 8z" />
+                <path d="M9 8V6a3 3 0 016 0v2" />
+            </symbol>
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M3 7h18M3 12h18M3 17h12" />
+            </symbol>
+            <symbol id="i-close" viewBox="0 0 24 24">
+                <path d="M5 5l14 14M19 5L5 19" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24">
+                <path d="M4 12h16M14 6l6 6-6 6" />
+            </symbol>
+            <symbol id="i-arrow-l" viewBox="0 0 24 24">
+                <path d="M20 12H4M10 6l-6 6 6 6" />
+            </symbol>
+            <symbol id="i-plus" viewBox="0 0 24 24">
+                <path d="M12 5v14M5 12h14" />
+            </symbol>
+            <symbol id="i-chev" viewBox="0 0 24 24">
+                <path d="M6 9l6 6 6-6" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z" />
+            </symbol>
+            <symbol id="i-truck" viewBox="0 0 24 24">
+                <path d="M2 6h12v10H2zM14 10h4l4 3v3h-8" />
+                <circle cx="7" cy="17.5" r="1.8" />
+                <circle cx="17" cy="17.5" r="1.8" />
+            </symbol>
+            <symbol id="i-return" viewBox="0 0 24 24">
+                <path d="M4 9h11a5 5 0 010 10H8" />
+                <path d="M8 5L4 9l4 4" />
+            </symbol>
+            <symbol id="i-scissors" viewBox="0 0 24 24">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="6" cy="18" r="3" />
+                <path d="M8.5 7.5L20 18M8.5 16.5L20 6" />
+            </symbol>
+            <symbol id="i-ruler" viewBox="0 0 24 24">
+                <path d="M3 15L15 3l6 6L9 21z" />
+                <path d="M7 11l2 2M10 8l2 2M13 5l2 2" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" />
+                <path d="M3 7l9 7 9-7" />
+            </symbol>
+            <symbol id="i-tag" viewBox="0 0 24 24">
+                <path d="M3 12V4h8l10 10-8 8z" />
+                <circle cx="7.5" cy="8.5" r="1.3" />
+            </symbol>
+            <symbol id="i-cal" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="16" />
+                <path d="M3 10h18M8 3v4M16 3v4" />
+            </symbol>
+            <symbol id="i-link" viewBox="0 0 24 24">
+                <path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1" />
+                <path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" />
+            </symbol>
+            <symbol id="i-filter" viewBox="0 0 24 24">
+                <path d="M3 6h18M6 12h12M10 18h4" />
+            </symbol>
+            <symbol id="i-lock" viewBox="0 0 24 24">
+                <rect x="5" y="11" width="14" height="10" />
+                <path d="M8 11V8a4 4 0 018 0v3" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+            </symbol>
+            <symbol id="i-instagram" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.3" cy="6.7" r=".8" />
+            </symbol>
+            <symbol id="i-facebook" viewBox="0 0 24 24">
+                <path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" />
+            </symbol>
+            <symbol id="i-pinterest" viewBox="0 0 24 24">
+                <path
+                    d="M12 3a8 8 0 00-2.9 15.4c-.1-.8-.1-2 .1-2.9l1.1-4.6s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.3 0 .8-.5 2-.8 3.1-.2.9.5 1.6 1.4 1.6 1.7 0 3-1.8 3-4.3 0-2.3-1.6-3.8-3.9-3.8a4 4 0 00-4.2 4c0 .8.3 1.7.7 2.1" />
+            </symbol>
+            <symbol id="i-youtube" viewBox="0 0 24 24">
+                <rect x="2.5" y="5.5" width="19" height="13" rx="3" />
+                <path d="M10 9.5v5l4.5-2.5z" />
+            </symbol>
+            <symbol id="i-box" viewBox="0 0 24 24">
+                <path d="M3 7l9-4 9 4v10l-9 4-9-4z" />
+                <path d="M3 7l9 4 9-4M12 11v10" />
+            </symbol>
+            <symbol id="i-sliders" viewBox="0 0 24 24">
+                <path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" />
+                <circle cx="16" cy="6" r="2" />
+                <circle cx="10" cy="12" r="2" />
+                <circle cx="18" cy="18" r="2" />
+            </symbol>
+        </defs>
+    </svg>
+    <div class="ruler" aria-hidden="true"></div>
+    <a class="skip" href="#demos">Skip to demos</a>
+    <header class="ld-hdr" id="ldh">
+        <div class="ld-hdr__in"><a class="logo" href="index.html" aria-label="RSfashion demo home">RSfashion</a>
+            <nav class="ld-nav" id="ldnav" aria-label="Sections"><a href="#demos">Homepages</a><a href="#pages">All
+                    pages</a><a href="#features">Features</a><a href="#responsive">Responsive</a><a
+                    href="#included">What’s inside</a></nav>
+            <div class="ld-hdr__r"><a class="btn btn--ghost btn--sm on-dark" href="home-1.html">Open the shop</a><a
+                    class="btn btn--brass btn--sm" href="#" data-buy>Purchase</a><button class="icon-btn ld-burger"
+                    id="ldburger" aria-label="Menu" aria-expanded="false"><svg class="i " aria-hidden="true">
+                        <use href="#i-menu" />
+                    </svg></button></div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="ld-hero is-dark" data-spot>
+            <div class="ld-hero__in container">
+                <div class="ld-hero__t">
+                    <span class="eyebrow" data-reveal>HTML5 · CSS3 · Vanilla JS · 20 pages</span>
+                    <h1 class="split-words">A shop window<i>cut to measure.</i></h1>
+                    <p class="lead" data-reveal>RSfashion is a complete tailoring and fashion eCommerce template. Five
+                        homepages, a shop that filters live, a cart that flies, a checkout that validates, and a motion
+                        system you will want to touch.</p>
+                    <div class="ld-cta" data-reveal><a class="btn btn--brass btn--lg" href="#demos">Explore the demos
+                            <svg class="i " aria-hidden="true">
+                                <use href="#i-arrow" />
+                            </svg></a><a class="btn btn--ghost btn--lg on-dark" href="home-1.html">Open the shop</a>
+                    </div>
+                    <dl class="ld-stats" data-reveal>
+                        <div>
+                            <dt><b data-count="20">0</b></dt>
+                            <dd>ready pages</dd>
+                        </div>
+                        <div>
+                            <dt><b data-count="5">0</b></dt>
+                            <dd>homepage layouts</dd>
+                        </div>
+                        <div>
+                            <dt><b data-count="0">0</b></dt>
+                            <dd>dependencies</dd>
+                        </div>
+                        <div>
+                            <dt><b data-count="320">0</b>px+</dt>
+                            <dd>fully responsive</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="ld-stage" data-tilt="6" aria-hidden="true">
+                    <div class="ld-float f1" data-depth="14">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / home-1</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/home-1.jpg"
+                                    alt="Preview of the home-1 page" data-scroll></div>
+                        </div>
+                    </div>
+                    <div class="ld-float f2" data-depth="-20">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / shop</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/shop.jpg" alt="Preview of the shop page"
+                                    data-scroll></div>
+                        </div>
+                    </div>
+                    <div class="ld-float f3" data-depth="26">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / product</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/product.jpg"
+                                    alt="Preview of the product page" data-scroll></div>
+                        </div>
+                    </div>
+                    <div class="ld-hang" data-depth="-30"><span class="hole"></span><b>N°20</b>pages,<br>one run</div>
+                </div>
+            </div>
+        </section>
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__t"><span>5 homepages</span><span>Live shop filters</span><span>Slide-out
+                    bag</span><span>4-step checkout</span><span>Fitting booking</span><span>Journal and
+                    posts</span><span>Page transitions</span><span>Fully responsive</span><span>Documentation
+                    included</span><span>5 homepages</span><span>Live shop filters</span><span>Slide-out
+                    bag</span><span>4-step checkout</span><span>Fitting booking</span><span>Journal and
+                    posts</span><span>Page transitions</span><span>Fully responsive</span><span>Documentation
+                    included</span></div>
+        </div>
+
+        <section class="section ld-demos" id="demos">
+            <div class="container">
+                <div class="ld-sh"><span class="eyebrow" data-reveal>Five homepages</span>
+                    <h2 class="h-l split-words">Five ways to open the shop.</h2>
+                    <p class="lead" data-reveal>Same header, same shop, different first impression. Hover a card to
+                        scroll the page, click to open the live demo.</p>
+                </div>
+                <div class="ld-grid ld-grid--home"><a class="ld-card" href="home-1.html" data-reveal
+                        data-cursor="Open"><span class="ld-num">01</span>
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / home-1</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/home-1.jpg"
+                                    alt="Preview of the home-1 page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Home one</b><span>The tailor’s hero</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                        <p>Giant type, a mannequin and a hover index of every piece.</p>
+                    </a><a class="ld-card" href="home-2.html" data-reveal data-cursor="Open"><span
+                            class="ld-num">02</span>
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / home-2</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/home-2.jpg"
+                                    alt="Preview of the home-2 page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Home two</b><span>Giant type</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                        <p>A headline-led layout with a process strip and numbered runs.</p>
+                    </a><a class="ld-card" href="home-3.html" data-reveal data-cursor="Open"><span
+                            class="ld-num">03</span>
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / home-3</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/home-3.jpg"
+                                    alt="Preview of the home-3 page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Home three</b><span>Editorial</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                        <p>Magazine rhythm: one hero piece, spec table, long-form story.</p>
+                    </a><a class="ld-card" href="home-4.html" data-reveal data-cursor="Open"><span
+                            class="ld-num">04</span>
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / home-4</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/home-4.jpg"
+                                    alt="Preview of the home-4 page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Home four</b><span>The hanging rail</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                        <p>A horizontal rail of garments you drag, with category tiles.</p>
+                    </a><a class="ld-card" href="home-5.html" data-reveal data-cursor="Open"><span
+                            class="ld-num">05</span>
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / home-5</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/home-5.jpg"
+                                    alt="Preview of the home-5 page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Home five</b><span>Split screen</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                        <p>Two halves, one marquee. The most compact opening.</p>
+                    </a></div>
+            </div>
+        </section>
+
+        <section class="section ld-pages bg-plaster" id="pages">
+            <div class="container">
+                <div class="ld-sh ld-sh--row">
+                    <div><span class="eyebrow" data-reveal>Fifteen inner pages</span>
+                        <h2 class="h-l split-words">Everything a store needs.</h2>
+                    </div>
+                    <div class="tabs" data-ldtabs role="tablist" aria-label="Filter pages"><button class="is-on"
+                            data-f="all">All</button><button data-f="shop">Shop</button><button data-f="checkout">Cart
+                            and checkout</button><button data-f="account">Account</button><button
+                            data-f="content">Content</button></div>
+                </div>
+                <div class="ld-grid ld-grid--pages" id="ldpages"><a class="ld-pcard" href="shop.html" data-cat="shop"
+                        data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / shop</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/shop.jpg" alt="Preview of the shop page"
+                                    loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Shop</b><span>Filters, sort, density</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="product.html" data-cat="shop" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / product</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/product.jpg"
+                                    alt="Preview of the product page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Product</b><span>Zoom, size finder, buy bar</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="wishlist.html" data-cat="shop" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / wishlist</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/wishlist.jpg"
+                                    alt="Preview of the wishlist page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Wishlist</b><span>Synced hearts</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="cart.html" data-cat="checkout" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / cart</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/cart.jpg" alt="Preview of the cart page"
+                                    loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Cart</b><span>Coupon, gift progress</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="checkout.html" data-cat="checkout" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / checkout</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/checkout.jpg"
+                                    alt="Preview of the checkout page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Checkout</b><span>4 validated steps</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="order-complete.html" data-cat="checkout" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / order-complete</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/order-complete.jpg"
+                                    alt="Preview of the order-complete page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Order complete</b><span>Confirmation</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="account.html" data-cat="account" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / account</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/account.jpg"
+                                    alt="Preview of the account page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Account</b><span>Orders and addresses</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="login.html" data-cat="account" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / login</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/login.jpg"
+                                    alt="Preview of the login page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Login and register</b><span>Tabbed forms</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="journal.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / journal</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/journal.jpg"
+                                    alt="Preview of the journal page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Journal</b><span>Filter by category</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="post.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / post</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/post.jpg" alt="Preview of the post page"
+                                    loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Single post</b><span>Reading progress</span></div><em><svg class="i "
+                                    aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="about.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / about</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/about.jpg"
+                                    alt="Preview of the about page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>About</b><span>Timeline and team</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="contact.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / contact</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/contact.jpg"
+                                    alt="Preview of the contact page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Contact</b><span>Validated form</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="faq.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / faq</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/faq.jpg" alt="Preview of the faq page"
+                                    loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>FAQ</b><span>Live search</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="fittings.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / fittings</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/fittings.jpg"
+                                    alt="Preview of the fittings page" loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>Fittings</b><span>Booking widget</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a><a class="ld-pcard" href="404.html" data-cat="content" data-cursor="Open">
+                        <div class="ld-browser ">
+                            <div class="ld-bar"><i></i><i></i><i></i><span>RSfashion / 404</span></div>
+                            <div class="ld-view"><img src="assets/img/previews/404.jpg" alt="Preview of the 404 page"
+                                    loading="lazy" data-scroll></div>
+                        </div>
+                        <div class="ld-meta">
+                            <div><b>404</b><span>Error page</span></div><em><svg class="i " aria-hidden="true">
+                                    <use href="#i-arrow" />
+                                </svg></em>
+                        </div>
+                    </a></div>
+            </div>
+        </section>
+
+        <section class="section ld-features is-dark bg-ink pinstripe" id="features">
+            <div class="container">
+                <div class="ld-sh"><span class="eyebrow" data-reveal>Interactions</span>
+                    <h2 class="h-l split-words">Details that feel expensive.</h2>
+                    <p class="lead" data-reveal>Every hover, transition and micro-interaction is hand-tuned and switches
+                        off for visitors who prefer reduced motion. Try them right here.</p>
+                </div>
+                <div class="ld-bento">
+                    <article class="ld-feat is-1" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-curtain"><i></i><span>RSfashion</span></div>
+                        </div>
+                        <h3>Page curtain</h3>
+                        <p>Every link wipes in a bottle-green curtain with the wordmark. Try any demo link.</p>
+                    </article>
+                    <article class="ld-feat is-2" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-tag">
+                                <div class="tg"><b>N°14</b>Peak-lapel<br>blazer</div>
+                            </div>
+                        </div>
+                        <h3>Hang tags</h3>
+                        <p>Tags swing on hover, the way they do in a shop window.</p>
+                    </article>
+                    <article class="ld-feat is-3" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-ruler"></div>
+                        </div>
+                        <h3>Tape-measure ruler</h3>
+                        <p>A running ruler along the edge, with a red start mark. It scales with the page.</p>
+                    </article>
+                    <article class="ld-feat is-4" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-mag"><a class="btn btn--brass" href="home-1.html">Open the shop</a></div>
+                        </div>
+                        <h3>Magnetic buttons</h3>
+                        <p>Buttons lean toward your cursor, ripple on press and fill on hover. Move over this one.</p>
+                    </article>
+                    <article class="ld-feat is-5" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-heart"><button class="fx-h" aria-label="Try the wishlist heart"><svg
+                                        viewBox="0 0 24 24">
+                                        <path
+                                            d="M12 21C5 16.5 2 13 2 9a5 5 0 0 1 10-1.5A5 5 0 0 1 22 9c0 4-3 7.5-10 12z" />
+                                    </svg></button></div>
+                        </div>
+                        <h3>Wishlist burst</h3>
+                        <p>A heart that answers back. Tap it.</p>
+                    </article>
+                    <article class="ld-feat is-6" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-fly"><i class="d"></i><svg class="bg" viewBox="0 0 24 24">
+                                    <use href="#i-bag" />
+                                </svg></div>
+                        </div>
+                        <h3>Fly to bag</h3>
+                        <p>Add a piece and a thumbnail arcs into the bag, which bumps in reply.</p>
+                    </article>
+                    <article class="ld-feat is-7" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-chips"><span>Outerwear</span><span>Size
+                                    M</span><span>Moss</span><span>Wool</span><span>$100 to $700</span></div>
+                        </div>
+                        <h3>Live filters</h3>
+                        <p>Category, size, colour, cloth, price and stock, all instant, with removable chips.</p>
+                    </article>
+                    <article class="ld-feat is-8" data-reveal data-spot>
+                        <div class="ld-fx">
+                            <div class="fx-spot"><span>Move your mouse</span></div>
+                        </div>
+                        <h3>Spotlight surfaces</h3>
+                        <p>Dark sections glow where the cursor goes. Hover this card.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section ld-resp" id="responsive">
+            <div class="container ld-resp__in">
+                <div class="ld-resp__t"><span class="eyebrow" data-reveal>Responsive</span>
+                    <h2 class="h-l split-words">Made for the phone in your hand.</h2>
+                    <p class="lead" data-reveal>Four breakpoints, a filters drawer, a mobile menu, a sticky buy bar and
+                        touch-friendly sizing. Nothing scrolls sideways at 320px.</p>
+                    <ul class="ld-bp" data-reveal>
+                        <li><b>1199</b>Laptop</li>
+                        <li><b>991</b>Tablet</li>
+                        <li><b>767</b>Large phone</li>
+                        <li><b>575</b>Phone</li>
+                    </ul>
+                </div>
+                <div class="ld-phones" data-tilt="5">
+                    <div class="ld-phone" data-depth="12">
+                        <div class="ld-notch"></div><img src="assets/img/previews/m-home.jpg" alt="Home one on a phone"
+                            loading="lazy">
+                    </div>
+                    <div class="ld-phone" data-depth="-18">
+                        <div class="ld-notch"></div><img src="assets/img/previews/m-shop.jpg" alt="Shop on a phone"
+                            loading="lazy">
+                    </div>
+                    <div class="ld-phone" data-depth="10">
+                        <div class="ld-notch"></div><img src="assets/img/previews/m-product.jpg"
+                            alt="Product on a phone" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section ld-incl" id="included">
+            <div class="container">
+                <div class="ld-sh"><span class="eyebrow" data-reveal>What’s inside</span>
+                    <h2 class="h-l split-words">Ready for your brand.</h2>
+                </div>
+                <ul class="ld-list">
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Documentation</b>
+                            <p>Illustrated, searchable guide with a WooCommerce porting plan.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Clean, labelled code</b>
+                            <p>One readable stylesheet with a contents list, plus a minified copy.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Config object</b>
+                            <p>Currency, coupon, delivery threshold and demo data in one place.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Self-hosted fonts</b>
+                            <p>Four OFL typefaces, subset woff files, no external requests.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Original SVG artwork</b>
+                            <p>39 garment illustrations, swatches and details, replaceable with photos.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Accessible</b>
+                            <p>Skip links, focus management, ARIA labels and reduced-motion support.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>No dependencies</b>
+                            <p>No jQuery and no framework. Just HTML, CSS and one script.</p>
+                        </div>
+                    </li>
+                    <li data-reveal><span><svg class="i " aria-hidden="true">
+                                <use href="#i-check" />
+                            </svg></span>
+                        <div><b>Retina ready</b>
+                            <p>Vector artwork and fonts stay sharp at any pixel density.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section ld-final is-dark bg-ink pinstripe" data-spot>
+            <div class="container">
+                <div class="ld-final__in">
+                    <h2 class="h-xl split-words">Open your atelier.</h2>
+                    <p class="lead" data-reveal>RSfashion v1.0.0 · 20 pages · Documentation included.</p>
+                    <div class="ld-cta" data-reveal><a class="btn btn--brass btn--lg" href="#" data-buy>Purchase RSfashion
+                            <svg class="i " aria-hidden="true">
+                                <use href="#i-arrow" />
+                            </svg></a><a class="btn btn--ghost btn--lg on-dark" href="home-1.html">Open the shop</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="ld-foot">
+        <div class="container"><a class="logo" href="index.html">RSfashion</a>
+            <p>© 2026 RSfashion Template. All names, prices and addresses are placeholders. Garments are original SVG
+                illustrations.</p><a class="link" href="#main">Back to top</a>
+        </div>
+    </footer>
+    <a class="ld-buy" href="#" data-buy>Purchase <svg class="i " aria-hidden="true">
+            <use href="#i-arrow" />
+        </svg></a>
+    <div class="page-fade curtain" aria-hidden="true"><span class="curtain__logo">RSfashion</span><i
+            class="curtain__line"></i></div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/motion.js"></script>
+    <script src="assets/js/landing.js"></script>
+</body>
+
+</html>

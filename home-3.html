@@ -1,0 +1,709 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Three | RSfashion – Tailoring &amp; Fashion eCommerce Template</title>
+  <meta name="description" content="Home three: editorial dark hero with a centred dress form.">
+  <meta name="theme-color" content="#0D1F1A">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.className += ' js boot'; setTimeout(function () { document.documentElement.classList.remove('boot') }, 2400);</script>
+</head>
+
+<body class="home-3">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"
+    focusable="false">
+    <defs>
+      <symbol id="i-search" viewbox="0 0 24 24">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="M20 20l-4-4"></path>
+      </symbol>
+      <symbol id="i-user" viewbox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path>
+      </symbol>
+      <symbol id="i-bag" viewbox="0 0 24 24">
+        <path d="M5 8h14l-1 12H6L5 8z"></path>
+        <path d="M9 8V6a3 3 0 016 0v2"></path>
+      </symbol>
+      <symbol id="i-heart" viewbox="0 0 24 24">
+        <path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"></path>
+      </symbol>
+      <symbol id="i-menu" viewbox="0 0 24 24">
+        <path d="M3 7h18M3 12h18M3 17h12"></path>
+      </symbol>
+      <symbol id="i-close" viewbox="0 0 24 24">
+        <path d="M5 5l14 14M19 5L5 19"></path>
+      </symbol>
+      <symbol id="i-arrow" viewbox="0 0 24 24">
+        <path d="M4 12h16M14 6l6 6-6 6"></path>
+      </symbol>
+      <symbol id="i-arrow-l" viewbox="0 0 24 24">
+        <path d="M20 12H4M10 6l-6 6 6 6"></path>
+      </symbol>
+      <symbol id="i-plus" viewbox="0 0 24 24">
+        <path d="M12 5v14M5 12h14"></path>
+      </symbol>
+      <symbol id="i-chev" viewbox="0 0 24 24">
+        <path d="M6 9l6 6 6-6"></path>
+      </symbol>
+      <symbol id="i-check" viewbox="0 0 24 24">
+        <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+      </symbol>
+      <symbol id="i-star" viewbox="0 0 24 24">
+        <path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"></path>
+      </symbol>
+      <symbol id="i-truck" viewbox="0 0 24 24">
+        <path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"></path>
+        <circle cx="7" cy="17.5" r="1.8"></circle>
+        <circle cx="17" cy="17.5" r="1.8"></circle>
+      </symbol>
+      <symbol id="i-return" viewbox="0 0 24 24">
+        <path d="M4 9h11a5 5 0 010 10H8"></path>
+        <path d="M8 5L4 9l4 4"></path>
+      </symbol>
+      <symbol id="i-scissors" viewbox="0 0 24 24">
+        <circle cx="6" cy="6" r="3"></circle>
+        <circle cx="6" cy="18" r="3"></circle>
+        <path d="M8.5 7.5L20 18M8.5 16.5L20 6"></path>
+      </symbol>
+      <symbol id="i-ruler" viewbox="0 0 24 24">
+        <path d="M3 15L15 3l6 6L9 21z"></path>
+        <path d="M7 11l2 2M10 8l2 2M13 5l2 2"></path>
+      </symbol>
+      <symbol id="i-mail" viewbox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14"></rect>
+        <path d="M3 7l9 7 9-7"></path>
+      </symbol>
+      <symbol id="i-tag" viewbox="0 0 24 24">
+        <path d="M3 12V4h8l10 10-8 8z"></path>
+        <circle cx="7.5" cy="8.5" r="1.3"></circle>
+      </symbol>
+      <symbol id="i-cal" viewbox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16"></rect>
+        <path d="M3 10h18M8 3v4M16 3v4"></path>
+      </symbol>
+      <symbol id="i-link" viewbox="0 0 24 24">
+        <path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"></path>
+        <path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"></path>
+      </symbol>
+      <symbol id="i-filter" viewbox="0 0 24 24">
+        <path d="M3 6h18M6 12h12M10 18h4"></path>
+      </symbol>
+      <symbol id="i-lock" viewbox="0 0 24 24">
+        <rect x="5" y="11" width="14" height="10"></rect>
+        <path d="M8 11V8a4 4 0 018 0v3"></path>
+      </symbol>
+      <symbol id="i-pin" viewbox="0 0 24 24">
+        <path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"></path>
+        <circle cx="12" cy="10" r="2.5"></circle>
+      </symbol>
+      <symbol id="i-phone" viewbox="0 0 24 24">
+        <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path>
+      </symbol>
+      <symbol id="i-instagram" viewbox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <circle cx="17.3" cy="6.7" r=".8"></circle>
+      </symbol>
+      <symbol id="i-facebook" viewbox="0 0 24 24">
+        <path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path>
+      </symbol>
+      <symbol id="i-pinterest" viewbox="0 0 24 24">
+        <path
+          d="M12 3a8 8 0 00-2.9 15.4c-.1-.8-.1-2 .1-2.9l1.1-4.6s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.3 0 .8-.5 2-.8 3.1-.2.9.5 1.6 1.4 1.6 1.7 0 3-1.8 3-4.3 0-2.3-1.6-3.8-3.9-3.8a4 4 0 00-4.2 4c0 .8.3 1.7.7 2.1">
+        </path>
+      </symbol>
+      <symbol id="i-youtube" viewbox="0 0 24 24">
+        <rect x="2.5" y="5.5" width="19" height="13" rx="3"></rect>
+        <path d="M10 9.5v5l4.5-2.5z"></path>
+      </symbol>
+      <symbol id="i-box" viewbox="0 0 24 24">
+        <path d="M3 7l9-4 9 4v10l-9 4-9-4z"></path>
+        <path d="M3 7l9 4 9-4M12 11v10"></path>
+      </symbol>
+      <symbol id="i-sliders" viewbox="0 0 24 24">
+        <path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"></path>
+        <circle cx="16" cy="6" r="2"></circle>
+        <circle cx="10" cy="12" r="2"></circle>
+        <circle cx="18" cy="18" r="2"></circle>
+      </symbol>
+    </defs>
+  </svg>
+  <div class="ruler" aria-hidden="true"></div>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="topbar__in"><span>Free alterations for your first year</span><span>Free shipping and returns on every
+        order</span><span><a href="fittings.html">Book a fitting</a></span></div>
+  </div>
+  <header class="header" id="top">
+    <div class="header__in">
+      <div class="header__l">
+        <div class="header__burger"><button class="icon-btn" data-open="drawer-menu" aria-label="Open menu"><svg
+              class="i " aria-hidden="true">
+              <use href="#i-menu"></use>
+            </svg></button></div>
+        <nav aria-label="Main">
+          <ul class="header__nav">
+            <li><a class="nav-link" href="home-1.html"
+                data-page="home-1.html home-2.html home-3.html home-4.html home-5.html">Home <svg class="i "
+                  aria-hidden="true">
+                  <use href="#i-chev"></use>
+                </svg></a>
+              <div class="dd"><a href="home-1.html">Home one<small>The tailor’s hero</small></a><a
+                  href="home-2.html">Home two<small>Giant type</small></a><a href="home-3.html">Home
+                  three<small>Editorial</small></a><a href="home-4.html">Home four<small>The hanging rail</small></a><a
+                  href="home-5.html">Home five<small>Split screen</small></a><a href="index.html">All
+                  demos<small>Overview</small></a></div>
+            </li>
+            <li class="has-mega"><a class="nav-link" href="shop.html" data-page="shop.html product.html">Shop <svg
+                  class="i " aria-hidden="true">
+                  <use href="#i-chev"></use>
+                </svg></a>
+              <div class="dd mega">
+                <div class="mega__in">
+                  <div>
+                    <h6>Departments</h6><a href="shop-1.html?cat=tailoring">Tailoring <small>41</small></a><a
+                      href="shop-2.html?cat=outerwear">Outerwear <small>28</small></a><a
+                      href="shop-3.html?cat=knitwear">Knitwear <small>36</small></a><a
+                      href="shop-4.html?cat=trousers">Trousers <small>33</small></a>
+                  </div>
+                  <div>
+                    <h6>Shop by</h6><a href="shop.html">New in</a><a href="shop.html">Best sellers</a><a
+                      href="shop.html">Back in stock</a><a href="shop.html">Gift cards</a>
+                  </div>
+                  <div>
+                    <h6>Shop pages</h6><a href="product.html">Single product</a><a href="cart.html">Cart</a><a
+                      href="checkout.html">Checkout</a><a href="wishlist.html">Wishlist</a>
+                  </div>
+                  <a class="mega__feat" href="product.html"><img src="assets/img/products/overcoat-oxblood.svg"
+                      alt=""><span><small>Run 14 · Best seller</small>The overcoat, $640</span></a>
+                </div>
+              </div>
+            </li>
+            <li><a class="nav-link" href="journal.html" data-page="journal.html post.html">Journal <svg class="i "
+                  aria-hidden="true">
+                  <use href="#i-chev"></use>
+                </svg></a>
+              <div class="dd"><a href="journal.html">All stories</a><a href="post.html">Single post</a></div>
+            </li>
+            <li><a class="nav-link" href="about.html"
+                data-page="about.html contact.html faq.html account.html login.html wishlist.html 404.html order-complete.html">Pages
+                <svg class="i " aria-hidden="true">
+                  <use href="#i-chev"></use>
+                </svg></a>
+              <div class="dd"><a href="about.html">About the atelier</a><a href="contact.html">Contact</a><a
+                  href="faq.html">FAQ</a><a href="fittings.html">Book a fitting</a><a href="account.html">My
+                  account</a><a href="login.html">Login and register</a><a href="wishlist.html">Wishlist</a><a
+                  href="order-complete.html">Order complete</a><a href="404.html">404 error</a></div>
+            </li>
+            <li><a class="nav-link" href="fittings.html" data-page="fittings.html">Fittings</a></li>
+          </ul>
+        </nav>
+      </div>
+      <a class="logo" href="home-1.html" aria-label="RSfashion home">RSfashion</a>
+      <div class="header__act">
+        <button class="icon-btn only-m" data-open="search" aria-label="Search"><svg class="i " aria-hidden="true">
+            <use href="#i-search"></use>
+          </svg></button>
+        <button class="txt nav-link hide-m" data-open="search">Search</button>
+        <a class="txt nav-link hide-m" href="account.html" data-page="account.html login.html">Account</a>
+        <a class="icon-btn hide-m" href="wishlist.html" aria-label="Wishlist"><svg class="i " aria-hidden="true">
+            <use href="#i-heart"></use>
+          </svg><span class="badge" data-wish-count="" hidden="">0</span></a>
+        <button class="icon-btn" data-open="drawer-cart" aria-label="Open bag"><svg class="i " aria-hidden="true">
+            <use href="#i-bag"></use>
+          </svg><span class="badge" data-cart-count="" hidden="">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="drawer drawer--left" id="drawer-menu" aria-hidden="true" aria-label="Menu">
+    <div class="drawer__hd"><span class="logo" style="font-size:24px">RSfashion</span><button class="icon-btn"
+        data-close="" aria-label="Close menu"><svg class="i " aria-hidden="true">
+          <use href="#i-close"></use>
+        </svg></button></div>
+    <div class="drawer__bd">
+      <ul class="mnav">
+        <li><button type="button">Home <svg class="i " aria-hidden="true">
+              <use href="#i-plus"></use>
+            </svg></button>
+          <ul>
+            <li><a href="home-1.html">Home one</a></li>
+            <li><a href="home-2.html">Home two</a></li>
+            <li><a href="home-3.html">Home three</a></li>
+            <li><a href="home-4.html">Home four</a></li>
+            <li><a href="home-5.html">Home five</a></li>
+          </ul>
+        </li>
+        <li><button type="button">Shop <svg class="i " aria-hidden="true">
+              <use href="#i-plus"></use>
+            </svg></button>
+          <ul>
+            <li><a href="shop.html">All pieces</a></li>
+            <li><a href="shop-1.html?cat=tailoring">Tailoring</a></li>
+            <li><a href="shop-2.html?cat=outerwear">Outerwear</a></li>
+            <li><a href="shop-3.html?cat=knitwear">Knitwear</a></li>
+            <li><a href="shop-4.html?cat=trousers">Trousers</a></li>
+            <li><a href="product.html">Single product</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+          </ul>
+        </li>
+        <li><button type="button">Journal <svg class="i " aria-hidden="true">
+              <use href="#i-plus"></use>
+            </svg></button>
+          <ul>
+            <li><a href="journal.html">All stories</a></li>
+            <li><a href="post.html">Single post</a></li>
+          </ul>
+        </li>
+        <li><button type="button">Pages <svg class="i " aria-hidden="true">
+              <use href="#i-plus"></use>
+            </svg></button>
+          <ul>
+            <li><a href="about.html">About the atelier</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="fittings.html">Book a fitting</a></li>
+            <li><a href="account.html">My account</a></li>
+            <li><a href="login.html">Login and register</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="order-complete.html">Order complete</a></li>
+            <li><a href="404.html">404 error</a></li>
+          </ul>
+        </li>
+        <li><a href="fittings.html">Fittings</a></li>
+      </ul>
+    </div>
+    <div class="mfoot"><a href="account.html">My account</a><a href="wishlist.html">Wishlist</a><span>Rua das Flores
+        112, Porto</span></div>
+  </aside>
+
+  <aside class="drawer" id="drawer-cart" aria-hidden="true" aria-label="Shopping bag">
+    <div class="drawer__hd">
+      <h3>Your bag</h3><button class="icon-btn" data-close="" aria-label="Close bag"><svg class="i " aria-hidden="true">
+          <use href="#i-close"></use>
+        </svg></button>
+    </div>
+    <div class="drawer__bd" data-mini-list=""></div>
+    <div class="drawer__ft" data-mini-foot="">
+      <div data-mini-gift=""></div>
+      <div class="mc-total mt-s"><span>Subtotal</span><span data-mini-sub="">$0</span></div>
+      <p class="form-note" style="margin-bottom:14px">Shipping, returns and first-year alterations are free.</p>
+      <a class="btn btn--block" href="checkout.html">Checkout <svg class="i " aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg></a>
+      <a class="btn btn--ghost btn--block mt-s" href="cart.html">View bag</a>
+    </div>
+  </aside>
+
+  <div class="search" id="search" aria-hidden="true" role="dialog" aria-label="Search">
+    <div class="search__in">
+      <button class="icon-btn search__close" data-close="" aria-label="Close search"><svg class="i " aria-hidden="true">
+          <use href="#i-close"></use>
+        </svg></button>
+      <form role="search"><label for="q">Search the atelier</label>
+        <div class="search__field"><svg class="i " aria-hidden="true">
+            <use href="#i-search"></use>
+          </svg><input id="q" type="search" placeholder="Overcoat, navy, linen…" autocomplete="off"></div>
+      </form>
+      <div class="search__tags"><span>Popular:</span><button type="button">Overcoat</button><button
+          type="button">Blazer</button><button type="button">Navy</button><button type="button">Linen</button><button
+          type="button">Cardigan</button></div>
+      <div class="search__res"></div>
+      <p class="search__empty" hidden=""></p>
+    </div>
+  </div>
+  <div class="scrim" data-close=""></div>
+
+  <main id="main">
+
+    <section class="h3hero is-dark">
+      <div class="container">
+        <div class="h3hero__in">
+          <div class="h3hero__txt"><span class="eyebrow">Autumn Winter 2026</span>
+            <h1 class="split-words mt-s">The blazer that <i>holds</i> its line.</h1>
+            <p class="lead" data-reveal="">Half-canvassed in Biella flannel, pick-stitched by hand and cut in a run of
+              forty. This season, N°01.</p>
+            <div class="h2hero__btns" data-reveal="" style="--d:2"><a class="btn btn--brass" href="product.html">Shop
+                the blazer</a><a class="btn btn--ghost" href="fittings.html">Book a fitting</a></div>
+          </div>
+          <div class="h3hero__fig"><img src="assets/img/products/peak-lapel-blazer-flannel.svg"
+              alt="Peak-lapel blazer on a dress form" width="400" height="680"></div>
+          <div class="specs" data-reveal="right">
+            <div><small>Cloth</small><b>Biella flannel</b><span>480 g/m², Piedmont</span></div>
+            <div><small>Hand work</small><b>Nine hours</b><span>Canvas, lapel and buttonholes</span></div>
+            <div><small>Run</small><b>14 of 40</b><span>6 left in size M</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sh">
+          <h2 data-reveal="">New this week</h2>
+          <p>Four pieces from run 14. When a size sells out, it stays out.</p><a class="link" href="shop.html">Shop new
+            in</a>
+        </div>
+        <div class="pgrid">
+          <article class="pcard" data-reveal="" style="--d:0" data-id="p01" data-no="01" data-cat="tailoring"
+            data-price="780" data-sizes="XS,S,M,L,XL" data-soldout="" data-colours="Flannel,Charcoal,Navy,Oxblood"
+            data-cloth="wool" data-pop="99">
+            <div class="pcard__media" style="--bg:#E3E4DF">
+              <a class="pcard__imgs" href="product.html" aria-label="Peak-lapel blazer"><img class="img-a"
+                  src="assets/img/products/peak-lapel-blazer-flannel.svg" alt="Peak-lapel blazer, Flannel"
+                  loading="lazy" width="400" height="680"><img class="img-b" src="assets/img/macro/flannel.svg" alt=""
+                  loading="lazy" width="400" height="500"></a>
+              <span class="tag tag--brass">New</span>
+              <button class="wish" data-wish="p01" aria-label="Save to wishlist"><svg class="i " aria-hidden="true">
+                  <use href="#i-heart"></use>
+                </svg></button>
+              <div class="pcard__quick"><span>Quick add</span>
+                <div class="sizes"><button type="button" data-quick="p01" data-size="XS">XS</button><button
+                    type="button" data-quick="p01" data-size="S">S</button><button type="button" data-quick="p01"
+                    data-size="M">M</button><button type="button" data-quick="p01" data-size="L">L</button><button
+                    type="button" data-quick="p01" data-size="XL">XL</button></div>
+              </div>
+            </div>
+            <div class="pcard__meta">
+              <h3><span class="mono-no">N°01</span><a href="product.html">Peak-lapel blazer</a></h3><span
+                class="price">$780</span>
+            </div>
+            <p class="pcard__sub">Flannel, Biella, canvassed</p>
+            <div class="dots"><button type="button" style="--c:#BDBBB3" class="is-on"
+                data-img="assets/img/products/peak-lapel-blazer-flannel.svg" data-macro="assets/img/macro/flannel.svg"
+                aria-label="Flannel"></button><button type="button" style="--c:#2A2D2C" class=""
+                data-img="assets/img/products/peak-lapel-blazer-charcoal.svg" data-macro="assets/img/macro/charcoal.svg"
+                aria-label="Charcoal"></button><button type="button" style="--c:#1C2535" class=""
+                data-img="assets/img/products/peak-lapel-blazer-navy.svg" data-macro="assets/img/macro/navy.svg"
+                aria-label="Navy"></button><button type="button" style="--c:#5A1F24" class=""
+                data-img="assets/img/products/peak-lapel-blazer-oxblood.svg" data-macro="assets/img/macro/oxblood.svg"
+                aria-label="Oxblood"></button></div>
+          </article>
+          <article class="pcard" data-reveal="" style="--d:1" data-id="p03" data-no="03" data-cat="outerwear"
+            data-price="640" data-sizes="XS,S,M,L,XL" data-soldout="" data-colours="Oxblood,Camel,Charcoal"
+            data-cloth="wool" data-pop="97">
+            <div class="pcard__media" style="--bg:#E0D9D2">
+              <a class="pcard__imgs" href="product.html" aria-label="Overcoat"><img class="img-a"
+                  src="assets/img/products/overcoat-oxblood.svg" alt="Overcoat, Oxblood" loading="lazy" width="400"
+                  height="680"><img class="img-b" src="assets/img/macro/oxblood.svg" alt="" loading="lazy" width="400"
+                  height="500"></a>
+              <span class="tag ">Best seller</span>
+              <button class="wish" data-wish="p03" aria-label="Save to wishlist"><svg class="i " aria-hidden="true">
+                  <use href="#i-heart"></use>
+                </svg></button>
+              <div class="pcard__quick"><span>Quick add</span>
+                <div class="sizes"><button type="button" data-quick="p03" data-size="XS">XS</button><button
+                    type="button" data-quick="p03" data-size="S">S</button><button type="button" data-quick="p03"
+                    data-size="M">M</button><button type="button" data-quick="p03" data-size="L">L</button><button
+                    type="button" data-quick="p03" data-size="XL">XL</button></div>
+              </div>
+            </div>
+            <div class="pcard__meta">
+              <h3><span class="mono-no">N°03</span><a href="product.html">Overcoat</a></h3><span
+                class="price">$640</span>
+            </div>
+            <p class="pcard__sub">Wool, cupro lined</p>
+            <div class="dots"><button type="button" style="--c:#5A1F24" class="is-on"
+                data-img="assets/img/products/overcoat-oxblood.svg" data-macro="assets/img/macro/oxblood.svg"
+                aria-label="Oxblood"></button><button type="button" style="--c:#A47C52" class=""
+                data-img="assets/img/products/overcoat-camel.svg" data-macro="assets/img/macro/camel.svg"
+                aria-label="Camel"></button><button type="button" style="--c:#2A2D2C" class=""
+                data-img="assets/img/products/overcoat-charcoal.svg" data-macro="assets/img/macro/charcoal.svg"
+                aria-label="Charcoal"></button></div>
+          </article>
+          <article class="pcard" data-reveal="" style="--d:2" data-id="p04" data-no="04" data-cat="knitwear"
+            data-price="198" data-sizes="XS,S,M,L,XL" data-soldout="" data-colours="Moss,Heather,Oxblood"
+            data-cloth="merino" data-pop="96">
+            <div class="pcard__media" style="--bg:#D8DAD3">
+              <a class="pcard__imgs" href="product.html" aria-label="Merino roll neck"><img class="img-a"
+                  src="assets/img/products/merino-roll-neck-moss.svg" alt="Merino roll neck, Moss" loading="lazy"
+                  width="400" height="680"><img class="img-b" src="assets/img/macro/moss.svg" alt="" loading="lazy"
+                  width="400" height="500"></a>
+
+              <button class="wish" data-wish="p04" aria-label="Save to wishlist"><svg class="i " aria-hidden="true">
+                  <use href="#i-heart"></use>
+                </svg></button>
+              <div class="pcard__quick"><span>Quick add</span>
+                <div class="sizes"><button type="button" data-quick="p04" data-size="XS">XS</button><button
+                    type="button" data-quick="p04" data-size="S">S</button><button type="button" data-quick="p04"
+                    data-size="M">M</button><button type="button" data-quick="p04" data-size="L">L</button><button
+                    type="button" data-quick="p04" data-size="XL">XL</button></div>
+              </div>
+            </div>
+            <div class="pcard__meta">
+              <h3><span class="mono-no">N°04</span><a href="product.html">Merino roll neck</a></h3><span
+                class="price">$198</span>
+            </div>
+            <p class="pcard__sub">Extra-fine, 12 gauge</p>
+            <div class="dots"><button type="button" style="--c:#454F3F" class="is-on"
+                data-img="assets/img/products/merino-roll-neck-moss.svg" data-macro="assets/img/macro/moss.svg"
+                aria-label="Moss"></button><button type="button" style="--c:#7B8087" class=""
+                data-img="assets/img/products/merino-roll-neck-heather.svg" data-macro="assets/img/macro/heather.svg"
+                aria-label="Heather"></button><button type="button" style="--c:#5A1F24" class=""
+                data-img="assets/img/products/merino-roll-neck-oxblood.svg" data-macro="assets/img/macro/oxblood.svg"
+                aria-label="Oxblood"></button></div>
+          </article>
+          <article class="pcard" data-reveal="" style="--d:3" data-id="p02" data-no="02" data-cat="trousers"
+            data-price="320" data-sizes="28,30,32,34,36" data-soldout="28" data-colours="Heather,Charcoal,Sand"
+            data-cloth="wool" data-pop="98">
+            <div class="pcard__media" style="--bg:#E3E4DF">
+              <a class="pcard__imgs" href="product.html" aria-label="Single-pleat trouser"><img class="img-a"
+                  src="assets/img/products/single-pleat-trouser-heather.svg" alt="Single-pleat trouser, Heather"
+                  loading="lazy" width="400" height="680"><img class="img-b" src="assets/img/macro/heather.svg" alt=""
+                  loading="lazy" width="400" height="500"></a>
+
+              <button class="wish" data-wish="p02" aria-label="Save to wishlist"><svg class="i " aria-hidden="true">
+                  <use href="#i-heart"></use>
+                </svg></button>
+              <div class="pcard__quick"><span>Quick add</span>
+                <div class="sizes"><button type="button" data-quick="p02" data-size="28" disabled="">28</button><button
+                    type="button" data-quick="p02" data-size="30">30</button><button type="button" data-quick="p02"
+                    data-size="32">32</button><button type="button" data-quick="p02" data-size="34">34</button><button
+                    type="button" data-quick="p02" data-size="36">36</button></div>
+              </div>
+            </div>
+            <div class="pcard__meta">
+              <h3><span class="mono-no">N°02</span><a href="product.html">Single-pleat trouser</a></h3><span
+                class="price">$320</span>
+            </div>
+            <p class="pcard__sub">Wool twill, fully lined</p>
+            <div class="dots"><button type="button" style="--c:#7B8087" class="is-on"
+                data-img="assets/img/products/single-pleat-trouser-heather.svg"
+                data-macro="assets/img/macro/heather.svg" aria-label="Heather"></button><button type="button"
+                style="--c:#2A2D2C" class="" data-img="assets/img/products/single-pleat-trouser-charcoal.svg"
+                data-macro="assets/img/macro/charcoal.svg" aria-label="Charcoal"></button><button type="button"
+                style="--c:#CFC8B8" class="" data-img="assets/img/products/single-pleat-trouser-sand.svg"
+                data-macro="assets/img/macro/sand.svg" aria-label="Sand"></button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--top0">
+      <div class="container">
+        <div class="mosaic">
+          <a class="big" href="shop-2.html?cat=outerwear" data-reveal=""><img
+              src="assets/img/products/overcoat-oxblood.svg" alt="" loading="lazy">
+            <div class="t"><span class="eyebrow">Outerwear</span>
+              <h3>The overcoat,<br>again</h3><span class="btn btn--sm">Shop outerwear <svg class="i "
+                  aria-hidden="true">
+                  <use href="#i-arrow"></use>
+                </svg></span>
+            </div>
+          </a>
+          <div class="mosaic__col"><a class="sm" href="shop-2.html?cat=outerwear" data-reveal=""
+              style="--pbg:#3B0F1D;--d:1"><img src="assets/img/products/chore-jacket-flannel.svg" alt="" loading="lazy">
+              <div class="t">
+                <h3>Jackets</h3>
+                <p>From $320</p>
+              </div>
+            </a>
+            <a class="sm" href="shop-3.html?cat=knitwear" data-reveal="" style="--pbg:#14352B;--d:2"><img
+                src="assets/img/products/merino-roll-neck-moss.svg" alt="" loading="lazy">
+              <div class="t">
+                <h3>Knitwear</h3>
+                <p>From $168</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-stone">
+      <div class="container">
+        <div class="splitrow">
+          <div data-reveal=""><span class="eyebrow">The atelier</span>
+            <h2 class="h-l mt-s">Cut and sewn<br>in one room.</h2>
+            <p class="lead mt-m" style="max-width:460px">Eleven people work around a single cutting table in Porto.
+              Every piece is signed on the label inside the pocket.</p>
+            <ul class="milllist mt-m">
+              <li><span>Pieces per run</span><span>40</span></li>
+              <li><span>Alterations</span><span>Free, first year</span></li>
+              <li><span>Repairs</span><span>For life</span></li>
+            </ul><a class="btn mt-m" href="about.html">Meet the atelier <svg class="i " aria-hidden="true">
+                <use href="#i-arrow"></use>
+              </svg></a>
+          </div>
+          <div data-reveal="right" style="aspect-ratio:1/1;overflow:hidden;background:#0F2B22"><img
+              src="assets/img/illustrations/cutting-table.svg"
+              alt="Cutting table with pattern pieces, scissors and a tape measure"
+              style="width:100%;height:100%;object-fit:cover" loading="lazy" data-parallax="0"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="sh">
+          <h2 data-reveal="">What owners say</h2>
+        </div>
+        <div class="reviews">
+          <div class="rv" data-reveal="" style="--d:0"><span class="stars" aria-label="5 out of 5 stars"><svg class="i "
+                aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg></span><q>The shoulder sits exactly where it should. I only needed the sleeves shortened.</q>
+            <div class="w"><b>Daniel R.</b>Peak-lapel blazer, size M</div>
+          </div>
+          <div class="rv" data-reveal="" style="--d:1"><span class="stars" aria-label="5 out of 5 stars"><svg class="i "
+                aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg></span><q>Heavier than I expected and all the better for it. A coat for ten winters.</q>
+            <div class="w"><b>Tomás A.</b>Overcoat, size L</div>
+          </div>
+          <div class="rv" data-reveal="" style="--d:2"><span class="stars" aria-label="5 out of 5 stars"><svg class="i "
+                aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg><svg class="i " aria-hidden="true">
+                <use href="#i-star"></use>
+              </svg></span><q>They pinned the hem while I had a coffee. Ready in two days.</q>
+            <div class="w"><b>Marta K.</b>Wide trouser, size 30</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section--top0">
+      <div class="container">
+        <div class="sh">
+          <h2 data-reveal="">From the journal</h2><a class="link" href="journal.html">Read all stories</a>
+        </div>
+        <div class="jgrid"><a class="jcard" href="post.html" data-reveal="" style="--d:0" data-cat="craft">
+            <div class="jcard__img"><img src="assets/img/illustrations/pattern-pieces.svg" alt="" loading="lazy"
+                style="object-position:center"></div><span class="jcard__cat">Craft</span>
+            <h3>How a peak lapel is cut, in eleven pieces</h3>
+            <div class="jcard__meta">8 min read · 12 October</div>
+          </a><a class="jcard" href="post.html" data-reveal="" style="--d:1" data-cat="details">
+            <div class="jcard__img"><img src="assets/img/illustrations/detail-button.svg" alt="" loading="lazy"
+                style="object-position:center"></div><span class="jcard__cat">Details</span>
+            <h3>Why we sew every button by hand</h3>
+            <div class="jcard__meta">5 min read · 3 October</div>
+          </a><a class="jcard" href="post.html" data-reveal="" style="--d:2" data-cat="cloth">
+            <div class="jcard__img"><img src="assets/img/illustrations/detail-label.svg" alt="" loading="lazy"
+                style="object-position:center"></div><span class="jcard__cat">Cloth</span>
+            <h3>A visit to the mill in Biella</h3>
+            <div class="jcard__meta">9 min read · 21 September</div>
+          </a></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__in">
+      <div class="footer__grid">
+        <div><a class="logo" href="home-1.html">RSfashion</a>
+          <p>Tailoring, knitwear and outerwear, drafted and finished in Porto. Made in numbered runs of forty.</p>
+          <div class="social mt-m"><a href="#" aria-label="Instagram"><svg class="i " aria-hidden="true">
+                <use href="#i-instagram"></use>
+              </svg></a><a href="#" aria-label="Facebook"><svg class="i " aria-hidden="true">
+                <use href="#i-facebook"></use>
+              </svg></a><a href="#" aria-label="Pinterest"><svg class="i " aria-hidden="true">
+                <use href="#i-pinterest"></use>
+              </svg></a><a href="#" aria-label="YouTube"><svg class="i " aria-hidden="true">
+                <use href="#i-youtube"></use>
+              </svg></a></div>
+        </div>
+        <div>
+          <h5>Shop</h5>
+          <ul>
+            <li><a href="shop.html">New in</a></li>
+            <li><a href="shop-1.html?cat=tailoring">Tailoring</a></li>
+            <li><a href="shop-2.html?cat=outerwear">Outerwear</a></li>
+            <li><a href="shop-3.html?cat=knitwear">Knitwear</a></li>
+            <li><a href="shop-4.html?cat=trousers">Trousers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Atelier</h5>
+          <ul>
+            <li><a href="fittings.html">Book a fitting</a></li>
+            <li><a href="fittings.html#services">Made to measure</a></li>
+            <li><a href="fittings.html#services">Alterations</a></li>
+            <li><a href="fittings.html#services">Repairs</a></li>
+            <li><a href="about.html">Our story</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Help</h5>
+          <ul>
+            <li><a href="faq.html">Delivery</a></li>
+            <li><a href="faq.html">Returns</a></li>
+            <li><a href="product.html">Size guide</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Account</h5>
+          <ul>
+            <li><a href="account.html">My account</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Bag</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="login.html">Sign in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__nl">
+        <h3>First sight of every numbered run.</h3>
+        <div>
+          <form class="nl-form" novalidate=""><input type="email" placeholder="Your email address"
+              aria-label="Email address"><button type="submit">Join the list</button></form>
+          <div class="nl-msg" role="status"></div>
+        </div>
+      </div>
+      <div class="footer__legal"><span>© 2026 RSfashion Atelier. All rights reserved.</span>
+        <div class="pay" aria-label="Payment methods">
+          <span>VISA</span><span>MASTERCARD</span><span>PAYPAL</span><span>APPLE PAY</span></div><span><a
+            href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Cookies</a></span>
+      </div>
+    </div>
+    <div class="footer__wm" aria-hidden="true">RSfashion</div>
+  </footer>
+  <div class="toasts" aria-live="polite"></div>
+  <button class="totop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><svg class="i "
+      aria-hidden="true">
+      <use href="#i-arrow"></use>
+    </svg></button>
+  <div class="cookie" role="dialog" aria-label="Cookies"><b>A word on cookies</b>
+    <p>We use a few to remember your bag and wishlist. Nothing else.</p>
+    <div class="row"><button class="btn btn--brass btn--sm" data-cookie="accept">Accept</button><button
+        class="btn btn--ghost on-dark btn--sm" data-cookie="decline">Decline</button></div>
+  </div>
+  <div class="page-fade curtain" aria-hidden="true"><span class="curtain__logo">RSfashion</span><i
+      class="curtain__line"></i></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/motion.js"></script>
+</body>
+
+</html>
